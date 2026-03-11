@@ -1,0 +1,7 @@
+{
+    "model_name": "probability_model_logistic",
+    "log_loss": 0.5529044702312911,
+    "brier_score": 0.18992475331099093,
+    "roc_auc": 0.7244775390355881,
+    "pr_auc": 0.5193213275072414
+}
